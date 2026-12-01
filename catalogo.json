@@ -1011,7 +1011,7 @@
       "family": "Buono Premium 4 anni",
       "issuer": "Cassa Depositi e Prestiti",
       "subscribableFrom": "2026-04-08",
-      "subscribableTo": "2026-05-07",
+      "subscribableTo": "2026-11-16",
       "method": "COMPOUND",
       "taxRate": "0.125",
       "dayCount": "ACT_ACT",

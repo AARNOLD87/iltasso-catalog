@@ -30,6 +30,8 @@ jobs:
               sys.exit(1)
           print(f"{len(ids)} products, all fine")
           PY
+      - name: Every Buono's rates give back its redemption coefficient
+        run: python3 check_coefficients.py
       - name: No product removed
         if: github.event_name == 'pull_request'
         run: |

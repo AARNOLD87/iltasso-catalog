@@ -1,0 +1,2784 @@
+{
+  "version": 1,
+  "comment": "Every figure comes from the issuer's official documents listed in each product's sources. Never add a rate without its source.",
+  "products": [
+    {
+      "id": "btp-valore-2027-06-13",
+      "name": "BTP Valore 13.06.2027 (1ª emissione)",
+      "family": "BTP Valore",
+      "issuer": "Repubblica Italiana",
+      "isin": "IT0005547390",
+      "subscribableFrom": "2023-06-05",
+      "subscribableTo": "2023-06-09",
+      "method": "SIMPLE",
+      "taxRate": "0.125",
+      "dayCount": "ACT_ACT",
+      "couponsPerYear": 2,
+      "dates": {
+        "type": "FIXED",
+        "start": "2023-06-13",
+        "maturity": "2027-06-13"
+      },
+      "rates": {
+        "type": "ABSOLUTE",
+        "steps": [
+          {
+            "from": "2023-06-13",
+            "rate": "0.0325"
+          },
+          {
+            "from": "2025-06-13",
+            "rate": "0.04"
+          }
+        ]
+      },
+      "maturityBonusRate": "0.005",
+      "sources": [
+        {
+          "publisher": "MEF - Dipartimento del Tesoro",
+          "title": "Risultati collocamento BTP Valore 13.06.2027 (9 giugno 2023)",
+          "url": "https://www.dt.mef.gov.it/export/sites/sitodt/modules/documenti_it/debito_pubblico/risultati_aste/risultati_aste_btp_valore/BTP-Valore-13.06.2027-1-Risultati-collocamento.pdf",
+          "checked": "2026-11-29"
+        },
+        {
+          "publisher": "MEF - Dipartimento del Tesoro",
+          "title": "Scheda informativa BTP Valore 13.06.2027",
+          "url": "https://www.dt.mef.gov.it/export/sites/sitodt/modules/documenti_it/debito_pubblico/comunicazioni_emissioni/btp_valore_comunicazione_emissione/BTP-Valore-13.06.2027-1-Scheda-Informativa.pdf",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Cedole semestrali. Premio fedeltà 0,5% solo per chi ha comprato in collocamento e tiene fino a scadenza."
+    },
+    {
+      "id": "btp-valore-2028-10-10",
+      "name": "BTP Valore 10.10.2028 (2ª emissione)",
+      "family": "BTP Valore",
+      "issuer": "Repubblica Italiana",
+      "isin": "IT0005565392",
+      "subscribableFrom": "2023-10-02",
+      "subscribableTo": "2023-10-06",
+      "method": "SIMPLE",
+      "taxRate": "0.125",
+      "dayCount": "ACT_ACT",
+      "couponsPerYear": 4,
+      "dates": {
+        "type": "FIXED",
+        "start": "2023-10-10",
+        "maturity": "2028-10-10"
+      },
+      "rates": {
+        "type": "ABSOLUTE",
+        "steps": [
+          {
+            "from": "2023-10-10",
+            "rate": "0.041"
+          },
+          {
+            "from": "2026-10-10",
+            "rate": "0.045"
+          }
+        ]
+      },
+      "maturityBonusRate": "0.005",
+      "sources": [
+        {
+          "publisher": "MEF - Dipartimento del Tesoro",
+          "title": "Risultati collocamento BTP Valore 10.10.2028 (6 ottobre 2023)",
+          "url": "https://www.dt.mef.gov.it/export/sites/sitodt/modules/documenti_it/debito_pubblico/risultati_aste/risultati_aste_btp_valore/BTP-Valore-10.10.2028-2-Risultati-collocamento.pdf",
+          "checked": "2026-11-29"
+        },
+        {
+          "publisher": "MEF - Dipartimento del Tesoro",
+          "title": "Scheda informativa BTP Valore 10.10.2028",
+          "url": "https://www.dt.mef.gov.it/export/sites/sitodt/modules/documenti_it/debito_pubblico/comunicazioni_emissioni/btp_valore_comunicazione_emissione/BTP-Valore-10.10.2028-2-Scheda-Informativa.pdf",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Cedole trimestrali. Premio fedeltà 0,5% solo per chi ha comprato in collocamento e tiene fino a scadenza."
+    },
+    {
+      "id": "btp-valore-2030-03-05",
+      "name": "BTP Valore 05.03.2030 (3ª emissione)",
+      "family": "BTP Valore",
+      "issuer": "Repubblica Italiana",
+      "isin": "IT0005583478",
+      "subscribableFrom": "2024-02-26",
+      "subscribableTo": "2024-03-01",
+      "method": "SIMPLE",
+      "taxRate": "0.125",
+      "dayCount": "ACT_ACT",
+      "couponsPerYear": 4,
+      "dates": {
+        "type": "FIXED",
+        "start": "2024-03-05",
+        "maturity": "2030-03-05"
+      },
+      "rates": {
+        "type": "ABSOLUTE",
+        "steps": [
+          {
+            "from": "2024-03-05",
+            "rate": "0.0325"
+          },
+          {
+            "from": "2027-03-05",
+            "rate": "0.04"
+          }
+        ]
+      },
+      "maturityBonusRate": "0.007",
+      "sources": [
+        {
+          "publisher": "MEF - Dipartimento del Tesoro",
+          "title": "Risultati collocamento BTP Valore 05.03.2030 (1 marzo 2024)",
+          "url": "https://www.dt.mef.gov.it/export/sites/sitodt/modules/documenti_it/debito_pubblico/risultati_aste/risultati_aste_btp_valore/BTP-Valore-05.03.2030-3-Risultati-collocamento.pdf",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Cedole trimestrali. Premio fedeltà 0,7% solo per chi ha comprato in collocamento e tiene fino a scadenza."
+    },
+    {
+      "id": "btp-valore-2030-05-14",
+      "name": "BTP Valore 14.05.2030 (4ª emissione)",
+      "family": "BTP Valore",
+      "issuer": "Repubblica Italiana",
+      "isin": "IT0005594491",
+      "subscribableFrom": "2024-05-06",
+      "subscribableTo": "2024-05-10",
+      "method": "SIMPLE",
+      "taxRate": "0.125",
+      "dayCount": "ACT_ACT",
+      "couponsPerYear": 4,
+      "dates": {
+        "type": "FIXED",
+        "start": "2024-05-14",
+        "maturity": "2030-05-14"
+      },
+      "rates": {
+        "type": "ABSOLUTE",
+        "steps": [
+          {
+            "from": "2024-05-14",
+            "rate": "0.0335"
+          },
+          {
+            "from": "2027-05-14",
+            "rate": "0.039"
+          }
+        ]
+      },
+      "maturityBonusRate": "0.008",
+      "sources": [
+        {
+          "publisher": "MEF - Dipartimento del Tesoro",
+          "title": "Risultati collocamento BTP Valore 14.05.2030 (10 maggio 2024)",
+          "url": "https://www.dt.mef.gov.it/export/sites/sitodt/modules/documenti_it/debito_pubblico/risultati_aste/risultati_aste_btp_valore/BTP-Valore-14.05.2030-4-Risultati-collocamento.pdf",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Cedole trimestrali. Premio fedeltà 0,8% solo per chi ha comprato in collocamento e tiene fino a scadenza."
+    },
+    {
+      "id": "btp-piu-2033-02-25",
+      "name": "BTP Più 25.02.2033",
+      "family": "BTP Più",
+      "issuer": "Repubblica Italiana",
+      "isin": "IT0005634792",
+      "subscribableFrom": "2025-02-17",
+      "subscribableTo": "2025-02-21",
+      "method": "SIMPLE",
+      "taxRate": "0.125",
+      "dayCount": "ACT_ACT",
+      "couponsPerYear": 4,
+      "dates": {
+        "type": "FIXED",
+        "start": "2025-02-25",
+        "maturity": "2033-02-25"
+      },
+      "rates": {
+        "type": "ABSOLUTE",
+        "steps": [
+          {
+            "from": "2025-02-25",
+            "rate": "0.0285"
+          },
+          {
+            "from": "2029-02-25",
+            "rate": "0.037"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "MEF - Dipartimento del Tesoro",
+          "title": "Risultati collocamento BTP Più 25.02.2033 (21 febbraio 2025)",
+          "url": "https://www.dt.mef.gov.it/export/sites/sitodt/modules/documenti_it/debito_pubblico/risultati_aste/risultati_aste_btp_valore/BTP-Piu-25.02.2033-Risultati-collocamento.pdf",
+          "checked": "2026-11-29"
+        },
+        {
+          "publisher": "MEF - Dipartimento del Tesoro",
+          "title": "Scheda informativa BTP Più 25.02.2033",
+          "url": "https://www.dt.mef.gov.it/export/sites/sitodt/modules/documenti_it/debito_pubblico/comunicazioni_emissioni/btp_valore_comunicazione_emissione/BTP-Piu-25.02.2033-Scheda-Informativa.pdf",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Cedole trimestrali, nessun premio fedeltà. Rimborso anticipato alla pari possibile il 26 febbraio 2029 (richiesta tra il 29 gennaio e il 16 febbraio 2029): qui il calcolo arriva alla scadenza naturale."
+    },
+    {
+      "id": "btp-valore-2032-10-28",
+      "name": "BTP Valore 28.10.2032 (6ª emissione)",
+      "family": "BTP Valore",
+      "issuer": "Repubblica Italiana",
+      "isin": "IT0005672016",
+      "subscribableFrom": "2025-10-20",
+      "subscribableTo": "2025-10-24",
+      "method": "SIMPLE",
+      "taxRate": "0.125",
+      "dayCount": "ACT_ACT",
+      "couponsPerYear": 4,
+      "dates": {
+        "type": "FIXED",
+        "start": "2025-10-28",
+        "maturity": "2032-10-28"
+      },
+      "rates": {
+        "type": "ABSOLUTE",
+        "steps": [
+          {
+            "from": "2025-10-28",
+            "rate": "0.026"
+          },
+          {
+            "from": "2028-10-28",
+            "rate": "0.031"
+          },
+          {
+            "from": "2030-10-28",
+            "rate": "0.04"
+          }
+        ]
+      },
+      "maturityBonusRate": "0.008",
+      "sources": [
+        {
+          "publisher": "MEF - Dipartimento del Tesoro",
+          "title": "Risultati collocamento BTP Valore 28.10.2032 (24 ottobre 2025)",
+          "url": "https://www.dt.mef.gov.it/export/sites/sitodt/modules/documenti_it/debito_pubblico/risultati_aste/risultati_aste_btp_valore/BTP-Valore-28.10.2032-6-Risultati-collocamento-.pdf",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Cedole trimestrali. Premio fedeltà 0,8% solo per chi ha comprato in collocamento e tiene fino a scadenza."
+    },
+    {
+      "id": "btp-valore-2032-03-10",
+      "name": "BTP Valore 10.03.2032 (7ª emissione)",
+      "family": "BTP Valore",
+      "issuer": "Repubblica Italiana",
+      "isin": "IT0005696320",
+      "subscribableFrom": "2026-03-02",
+      "subscribableTo": "2026-03-06",
+      "method": "SIMPLE",
+      "taxRate": "0.125",
+      "dayCount": "ACT_ACT",
+      "couponsPerYear": 4,
+      "dates": {
+        "type": "FIXED",
+        "start": "2026-03-10",
+        "maturity": "2032-03-10"
+      },
+      "rates": {
+        "type": "ABSOLUTE",
+        "steps": [
+          {
+            "from": "2026-03-10",
+            "rate": "0.026"
+          },
+          {
+            "from": "2028-03-10",
+            "rate": "0.032"
+          },
+          {
+            "from": "2030-03-10",
+            "rate": "0.038"
+          }
+        ]
+      },
+      "maturityBonusRate": "0.008",
+      "sources": [
+        {
+          "publisher": "MEF - Dipartimento del Tesoro",
+          "title": "Risultati collocamento BTP Valore 10.03.2032 (6 marzo 2026)",
+          "url": "https://www.dt.mef.gov.it/export/sites/sitodt/modules/documenti_it/debito_pubblico/risultati_aste/risultati_aste_btp_valore/BTP-Valore-10.03.2032-7-Risultati-collocamento.pdf",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Cedole trimestrali. Premio fedeltà 0,8% solo per chi ha comprato in collocamento e tiene fino a scadenza."
+    },
+    {
+      "id": "btp-valore-2031-10-27",
+      "name": "BTP Valore 27.10.2031 (8ª emissione)",
+      "family": "BTP Valore",
+      "issuer": "Repubblica Italiana",
+      "isin": "IT0005735201",
+      "subscribableFrom": "2026-10-19",
+      "subscribableTo": "2026-10-23",
+      "method": "SIMPLE",
+      "taxRate": "0.125",
+      "dayCount": "ACT_ACT",
+      "couponsPerYear": 4,
+      "dates": {
+        "type": "FIXED",
+        "start": "2026-10-27",
+        "maturity": "2031-10-27"
+      },
+      "rates": {
+        "type": "ABSOLUTE",
+        "steps": [
+          {
+            "from": "2026-10-27",
+            "rate": "0.0375"
+          },
+          {
+            "from": "2028-10-27",
+            "rate": "0.042"
+          },
+          {
+            "from": "2030-10-27",
+            "rate": "0.0475"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "MEF - Dipartimento del Tesoro",
+          "title": "Risultati collocamento BTP Valore e BTP Valore Insieme 27.10.2031 (23 ottobre 2026)",
+          "url": "https://www.dt.mef.gov.it/export/sites/sitodt/modules/documenti_it/debito_pubblico/risultati_aste/risultati_aste_btp_valore/BTP-Valore-e-BTP-Valore-Insieme-27.10.2031-8-e-9-Risultati-collocamento.pdf",
+          "checked": "2026-11-29"
+        },
+        {
+          "publisher": "MEF - Dipartimento del Tesoro",
+          "title": "FAQ BTP Valore aggiornate al 06.10.2026",
+          "url": "https://www.dt.mef.gov.it/export/sites/sitodt/modules/documenti_it/debito_pubblico/comunicazioni_emissioni/btp_valore_comunicazione_emissione/BTP-Valore-FAQ-aggiornato-al-06.10.2026.pdf",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Cedole trimestrali. Questa emissione non ha premio fedeltà."
+    },
+    {
+      "id": "btp-valore-insieme-2031-10-27",
+      "name": "BTP Valore Insieme 27.10.2031 (9ª emissione)",
+      "family": "BTP Valore Insieme",
+      "issuer": "Repubblica Italiana",
+      "isin": "IT0005735227",
+      "subscribableFrom": "2026-10-19",
+      "subscribableTo": "2026-10-23",
+      "method": "LUMP_SUM",
+      "taxRate": "0.125",
+      "dayCount": "ACT_ACT",
+      "dates": {
+        "type": "FIXED",
+        "start": "2026-10-27",
+        "maturity": "2031-10-27"
+      },
+      "rates": {
+        "type": "ABSOLUTE",
+        "steps": [
+          {
+            "from": "2026-10-27",
+            "rate": "0.227"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "MEF - Dipartimento del Tesoro",
+          "title": "Risultati collocamento BTP Valore e BTP Valore Insieme 27.10.2031 (23 ottobre 2026)",
+          "url": "https://www.dt.mef.gov.it/export/sites/sitodt/modules/documenti_it/debito_pubblico/risultati_aste/risultati_aste_btp_valore/BTP-Valore-e-BTP-Valore-Insieme-27.10.2031-8-e-9-Risultati-collocamento.pdf",
+          "checked": "2026-11-29"
+        },
+        {
+          "publisher": "MEF - Dipartimento del Tesoro",
+          "title": "Scheda informativa BTP Valore Insieme 27.10.2031",
+          "url": "https://www.dt.mef.gov.it/export/sites/sitodt/modules/documenti_it/debito_pubblico/comunicazioni_emissioni/btp_valore_comunicazione_emissione/BTP-Valore-Insieme-27.10.2031-9-Scheda-Informativa.pdf",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Una sola cedola del 22,70% del capitale, pagata a scadenza insieme al rimborso."
+    },
+    {
+      "id": "bfp-tf212a230606",
+      "name": "Buono 3x4 serie TF212A230606",
+      "family": "Buono 3x4",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2023-06-06",
+      "subscribableTo": "2023-09-06",
+      "method": "COMPOUND",
+      "taxRate": "0.125",
+      "dayCount": "ACT_ACT",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "months": 144
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.0125"
+          },
+          {
+            "months": 36,
+            "rate": "0.0225"
+          },
+          {
+            "months": 72,
+            "rate": "0.0326"
+          },
+          {
+            "months": 108,
+            "rate": "0.0426"
+          }
+        ]
+      },
+      "maturityFactor": "1.38478378",
+      "sources": [
+        {
+          "publisher": "Poste Italiane - Cassa Depositi e Prestiti",
+          "title": "Foglio informativo Buono 3x4 serie TF212A230606",
+          "url": "https://www.media.poste.it/60c92288-a9b7-4c5f-852b-b3cea61f7d1d/web/fi-tf212a230606",
+          "checked": "2026-11-29"
+        },
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico Buono 3x4",
+          "url": "https://buonielibretti.poste.it/buoni-fruttiferi-postali/storico-buono-3x4/",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Il tasso cresce a ogni triennio: chi rimborsa prima perde gli interessi del triennio in corso. Il calcolo vale tenendo il buono fino alla scadenza. Esente da imposta di successione; bollo esente fino a 5.000 € di valore complessivo."
+    },
+    {
+      "id": "bfp-tf212a230907",
+      "name": "Buono 3x4 serie TF212A230907",
+      "family": "Buono 3x4",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2023-09-07",
+      "subscribableTo": "2023-10-04",
+      "method": "COMPOUND",
+      "taxRate": "0.125",
+      "dayCount": "ACT_ACT",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "months": 144
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.0125"
+          },
+          {
+            "months": 36,
+            "rate": "0.0225"
+          },
+          {
+            "months": 72,
+            "rate": "0.0326"
+          },
+          {
+            "months": 108,
+            "rate": "0.0528"
+          }
+        ]
+      },
+      "maturityFactor": "1.42576089",
+      "sources": [
+        {
+          "publisher": "Poste Italiane - Cassa Depositi e Prestiti",
+          "title": "Foglio informativo Buono 3x4 serie TF212A230907",
+          "url": "https://www.media.poste.it/7a724bd1-8dca-4cef-98c7-0acff50100c2/web/fi-tf212a230907",
+          "checked": "2026-11-29"
+        },
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico Buono 3x4",
+          "url": "https://buonielibretti.poste.it/buoni-fruttiferi-postali/storico-buono-3x4/",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Il tasso cresce a ogni triennio: chi rimborsa prima perde gli interessi del triennio in corso. Il calcolo vale tenendo il buono fino alla scadenza. Esente da imposta di successione; bollo esente fino a 5.000 € di valore complessivo."
+    },
+    {
+      "id": "bfp-tf212a231005",
+      "name": "Buono 3x4 serie TF212A231005",
+      "family": "Buono 3x4",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2023-10-05",
+      "subscribableTo": "2023-12-27",
+      "method": "COMPOUND",
+      "taxRate": "0.125",
+      "dayCount": "ACT_ACT",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "months": 144
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.0125"
+          },
+          {
+            "months": 36,
+            "rate": "0.0225"
+          },
+          {
+            "months": 72,
+            "rate": "0.0326"
+          },
+          {
+            "months": 108,
+            "rate": "0.0631"
+          }
+        ]
+      },
+      "maturityFactor": "1.46784678",
+      "sources": [
+        {
+          "publisher": "Poste Italiane - Cassa Depositi e Prestiti",
+          "title": "Foglio informativo Buono 3x4 serie TF212A231005",
+          "url": "https://www.media.poste.it/b840c6e9-1f02-438c-8bc4-d687807b1082/file/fi-TF212A231005",
+          "checked": "2026-11-29"
+        },
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico Buono 3x4",
+          "url": "https://buonielibretti.poste.it/buoni-fruttiferi-postali/storico-buono-3x4/",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Il tasso cresce a ogni triennio: chi rimborsa prima perde gli interessi del triennio in corso. Il calcolo vale tenendo il buono fino alla scadenza. Esente da imposta di successione; bollo esente fino a 5.000 € di valore complessivo."
+    },
+    {
+      "id": "bfp-tf212a231228",
+      "name": "Buono 3x4 serie TF212A231228",
+      "family": "Buono 3x4",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2023-12-28",
+      "subscribableTo": "2024-09-18",
+      "method": "COMPOUND",
+      "taxRate": "0.125",
+      "dayCount": "ACT_ACT",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "months": 144
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.0125"
+          },
+          {
+            "months": 36,
+            "rate": "0.0225"
+          },
+          {
+            "months": 72,
+            "rate": "0.025"
+          },
+          {
+            "months": 108,
+            "rate": "0.0401"
+          }
+        ]
+      },
+      "maturityFactor": "1.34488882",
+      "sources": [
+        {
+          "publisher": "Poste Italiane - Cassa Depositi e Prestiti",
+          "title": "Foglio informativo Buono 3x4 serie TF212A231228",
+          "url": "https://www.media.poste.it/53b38a83-cfbf-4ab1-a9ce-4532825412f0/file/fi-TF212A231228",
+          "checked": "2026-11-29"
+        },
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico Buono 3x4",
+          "url": "https://buonielibretti.poste.it/buoni-fruttiferi-postali/storico-buono-3x4/",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Il tasso cresce a ogni triennio: chi rimborsa prima perde gli interessi del triennio in corso. Il calcolo vale tenendo il buono fino alla scadenza. Esente da imposta di successione; bollo esente fino a 5.000 € di valore complessivo."
+    },
+    {
+      "id": "bfp-tf212a250211",
+      "name": "Buono 3x4 serie TF212A250211",
+      "family": "Buono 3x4",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2025-02-11",
+      "subscribableTo": "2026-04-07",
+      "method": "COMPOUND",
+      "taxRate": "0.125",
+      "dayCount": "ACT_ACT",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "months": 144
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.01"
+          },
+          {
+            "months": 36,
+            "rate": "0.02"
+          },
+          {
+            "months": 72,
+            "rate": "0.0377"
+          },
+          {
+            "months": 108,
+            "rate": "0.0528"
+          }
+        ]
+      },
+      "maturityFactor": "1.42576089",
+      "sources": [
+        {
+          "publisher": "Poste Italiane - Cassa Depositi e Prestiti",
+          "title": "Foglio informativo Buono 3x4 serie TF212A250211",
+          "url": "https://www.media.poste.it/b4bea999-b782-4082-b639-5ad3ae18820a/file/fi-TF212A250211-240625",
+          "checked": "2026-11-29"
+        },
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico Buono 3x4",
+          "url": "https://buonielibretti.poste.it/buoni-fruttiferi-postali/storico-buono-3x4/",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Il tasso cresce a ogni triennio: chi rimborsa prima perde gli interessi del triennio in corso. Il calcolo vale tenendo il buono fino alla scadenza. Esente da imposta di successione; bollo esente fino a 5.000 € di valore complessivo."
+    },
+    {
+      "id": "bfp-tf116a221027",
+      "name": "Buono 4x4 serie TF116A221027",
+      "family": "Buono 4x4",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2022-10-27",
+      "subscribableTo": "2023-06-05",
+      "method": "COMPOUND",
+      "taxRate": "0.125",
+      "dayCount": "ACT_ACT",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "months": 192
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.015"
+          },
+          {
+            "months": 48,
+            "rate": "0.025"
+          },
+          {
+            "months": 96,
+            "rate": "0.0275"
+          },
+          {
+            "months": 144,
+            "rate": "0.0528"
+          }
+        ]
+      },
+      "maturityFactor": "1.60470644",
+      "sources": [
+        {
+          "publisher": "Poste Italiane - Cassa Depositi e Prestiti",
+          "title": "Foglio informativo Buono 4x4 serie TF116A221027",
+          "url": "https://www.media.poste.it/78c70e2a-8c0f-458c-92d1-dacf45028326/web/fi-tf116a221027",
+          "checked": "2026-11-29"
+        },
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico Buono 4x4",
+          "url": "https://buonielibretti.poste.it/buoni-fruttiferi-postali/storico-buono-4x4",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Il tasso cresce a ogni quadriennio: chi rimborsa prima perde gli interessi del quadriennio in corso. Il calcolo vale tenendo il buono fino alla scadenza. Esente da imposta di successione; bollo esente fino a 5.000 € di valore complessivo."
+    },
+    {
+      "id": "bfp-tf103a221027",
+      "name": "Buono 3 anni Plus serie TF103A221027",
+      "family": "Buono 3 anni Plus",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2022-10-27",
+      "subscribableTo": "2023-06-05",
+      "method": "COMPOUND",
+      "taxRate": "0.125",
+      "dayCount": "ACT_ACT",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "months": 36
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.015"
+          }
+        ]
+      },
+      "maturityFactor": "1.04567838",
+      "sources": [
+        {
+          "publisher": "Poste Italiane - Cassa Depositi e Prestiti",
+          "title": "Foglio informativo Buono 3 anni Plus serie TF103A221027",
+          "url": "https://www.media.poste.it/4a65e4aa-7b69-47f7-9413-453a88de5ac5/web/fi-tf103a221027",
+          "checked": "2026-11-29"
+        },
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico Buono 3 anni Plus",
+          "url": "https://buonielibretti.poste.it/buoni-fruttiferi-postali/storico-buono-3-anni-plus",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Interessi solo alla scadenza: chi rimborsa prima non riceve interessi. Esente da imposta di successione; bollo esente fino a 5.000 € di valore complessivo."
+    },
+    {
+      "id": "bfp-tf103a230606",
+      "name": "Buono 3 anni Plus serie TF103A230606",
+      "family": "Buono 3 anni Plus",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2023-06-06",
+      "subscribableTo": "2023-10-04",
+      "method": "COMPOUND",
+      "taxRate": "0.125",
+      "dayCount": "ACT_ACT",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "months": 36
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.02"
+          }
+        ]
+      },
+      "maturityFactor": "1.06120800",
+      "sources": [
+        {
+          "publisher": "Poste Italiane - Cassa Depositi e Prestiti",
+          "title": "Foglio informativo Buono 3 anni Plus serie TF103A230606",
+          "url": "https://www.media.poste.it/f2de51c1-0fda-4c52-af16-f2496e4aa044/web/fi-tf103a230606",
+          "checked": "2026-11-29"
+        },
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico Buono 3 anni Plus",
+          "url": "https://buonielibretti.poste.it/buoni-fruttiferi-postali/storico-buono-3-anni-plus",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Interessi solo alla scadenza: chi rimborsa prima non riceve interessi. Esente da imposta di successione; bollo esente fino a 5.000 € di valore complessivo."
+    },
+    {
+      "id": "bfp-tf206a231005",
+      "name": "Buono Rinnova serie TF206A231005",
+      "family": "Buono Rinnova",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2023-10-05",
+      "subscribableTo": "2023-12-27",
+      "method": "COMPOUND",
+      "taxRate": "0.125",
+      "dayCount": "ACT_ACT",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "months": 72
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.0175"
+          },
+          {
+            "months": 36,
+            "rate": "0.0477"
+          }
+        ]
+      },
+      "maturityFactor": "1.21154727",
+      "sources": [
+        {
+          "publisher": "Poste Italiane - Cassa Depositi e Prestiti",
+          "title": "Foglio informativo Buono Rinnova serie TF206A231005",
+          "url": "https://www.media.poste.it/6d69484e-989a-4c17-a340-4347ebb06031/file/fi-TF206A231005",
+          "checked": "2026-11-29"
+        },
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico Buono Rinnova",
+          "url": "https://buonielibretti.poste.it/buoni-fruttiferi-postali/storico-buono-rinnova",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo per chi reinveste buoni scaduti e rimborsati dal 1° agosto 2023. Il tasso cresce a ogni triennio: chi rimborsa prima perde gli interessi del triennio in corso. Il calcolo vale tenendo il buono fino alla scadenza. Esente da imposta di successione; bollo esente fino a 5.000 € di valore complessivo."
+    },
+    {
+      "id": "bfp-tf206a231228",
+      "name": "Buono Rinnova serie TF206A231228",
+      "family": "Buono Rinnova",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2023-12-28",
+      "subscribableTo": "2024-04-22",
+      "method": "COMPOUND",
+      "taxRate": "0.125",
+      "dayCount": "ACT_ACT",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "months": 72
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.0175"
+          },
+          {
+            "months": 36,
+            "rate": "0.0326"
+          }
+        ]
+      },
+      "maturityFactor": "1.15969342",
+      "sources": [
+        {
+          "publisher": "Poste Italiane - Cassa Depositi e Prestiti",
+          "title": "Foglio informativo Buono Rinnova serie TF206A231228",
+          "url": "https://www.media.poste.it/3cd17097-2f01-44fd-927e-84c09b4aafe3/file/fi-TF206A231228",
+          "checked": "2026-11-29"
+        },
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico Buono Rinnova",
+          "url": "https://buonielibretti.poste.it/buoni-fruttiferi-postali/storico-buono-rinnova",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo per chi reinveste buoni scaduti e rimborsati dal 1° agosto 2023. Il tasso cresce a ogni triennio: chi rimborsa prima perde gli interessi del triennio in corso. Il calcolo vale tenendo il buono fino alla scadenza. Esente da imposta di successione; bollo esente fino a 5.000 € di valore complessivo."
+    },
+    {
+      "id": "bfp-tf101a240523",
+      "name": "Buono Premium serie TF101A240523",
+      "family": "Buono Premium",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2024-05-23",
+      "subscribableTo": "2024-07-11",
+      "method": "COMPOUND",
+      "taxRate": "0.125",
+      "dayCount": "ACT_ACT",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "months": 12
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.035"
+          }
+        ]
+      },
+      "maturityFactor": "1.03500000",
+      "sources": [
+        {
+          "publisher": "Poste Italiane - Cassa Depositi e Prestiti",
+          "title": "Foglio informativo Buono Premium serie TF101A240523",
+          "url": "https://www.media.poste.it/0dc5033c-8ca5-4ae4-9a4a-c013c377013b/file/fi-TF101A240523",
+          "checked": "2026-11-29"
+        },
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico Buono Premium",
+          "url": "https://buonielibretti.poste.it/buoni-fruttiferi-postali/storico-buono-premium",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo da Libretto, per la Nuova Liquidità arrivata dopo il 16 maggio 2024. Interessi solo alla scadenza dell'anno. Esente da imposta di successione; bollo esente fino a 5.000 € di valore complessivo."
+    },
+    {
+      "id": "bfp-tf101a260922",
+      "name": "Buono Premium serie TF101A260922",
+      "family": "Buono Premium",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2026-09-22",
+      "subscribableTo": "2026-11-05",
+      "method": "COMPOUND",
+      "taxRate": "0.125",
+      "dayCount": "ACT_ACT",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "months": 12
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.0325"
+          }
+        ]
+      },
+      "maturityFactor": "1.03250000",
+      "sources": [
+        {
+          "publisher": "Poste Italiane - Cassa Depositi e Prestiti",
+          "title": "Foglio informativo Buono Premium serie TF101A260922",
+          "url": "https://www.media.poste.it/f0e2bdae-3458-45ad-a6f6-cfbf35ee67ff/file/fi-TF101A260922",
+          "checked": "2026-11-29"
+        },
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico Buono Premium",
+          "url": "https://buonielibretti.poste.it/buoni-fruttiferi-postali/storico-buono-premium",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo da Libretto, per la Nuova Liquidità arrivata dopo il 17 settembre 2026. Interessi solo alla scadenza dell'anno. Esente da imposta di successione; bollo esente fino a 5.000 € di valore complessivo."
+    },
+    {
+      "id": "bfp-tf004a251031",
+      "name": "Buono Premium 4 anni serie TF004A251031",
+      "family": "Buono Premium 4 anni",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2025-10-31",
+      "subscribableTo": "2025-12-29",
+      "method": "COMPOUND",
+      "taxRate": "0.125",
+      "dayCount": "ACT_ACT",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "months": 48
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.025"
+          }
+        ]
+      },
+      "maturityFactor": "1.10381289",
+      "sources": [
+        {
+          "publisher": "Poste Italiane - Cassa Depositi e Prestiti",
+          "title": "Foglio informativo Buono Premium 4 anni serie TF004A251031",
+          "url": "https://www.media.poste.it/8f3fe61a-42c2-429c-8e3f-cd22e5e1a18f/file/fi-TF004A251031",
+          "checked": "2026-11-29"
+        },
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico Buono Premium 4 anni",
+          "url": "https://buonielibretti.poste.it/buoni-fruttiferi-postali/storico-buono-premium-4-anni",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo da Libretto, per la Nuova Liquidità arrivata dopo il 29 ottobre 2025. Interessi solo alla scadenza: chi rimborsa prima non riceve interessi. Esente da imposta di successione; bollo esente fino a 5.000 € di valore complessivo."
+    },
+    {
+      "id": "bfp-tf004a260408",
+      "name": "Buono Premium 4 anni serie TF004A260408",
+      "family": "Buono Premium 4 anni",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2026-04-08",
+      "subscribableTo": "2026-05-07",
+      "method": "COMPOUND",
+      "taxRate": "0.125",
+      "dayCount": "ACT_ACT",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "months": 48
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.03"
+          }
+        ]
+      },
+      "maturityFactor": "1.12550881",
+      "sources": [
+        {
+          "publisher": "Poste Italiane - Cassa Depositi e Prestiti",
+          "title": "Foglio informativo Buono Premium 4 anni serie TF004A260408",
+          "url": "https://www.media.poste.it/0e92b112-9e3f-420c-b0d4-4cd1a37a853b/file/fi-TF004A260408",
+          "checked": "2026-11-29"
+        },
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico Buono Premium 4 anni",
+          "url": "https://buonielibretti.poste.it/buoni-fruttiferi-postali/storico-buono-premium-4-anni",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo da Libretto, per la Nuova Liquidità arrivata dopo il 2 aprile 2026. Fine collocamento 7 maggio 2026 secondo il foglio informativo; lo storico Poste indica anche il 16 novembre 2026. Interessi solo alla scadenza: chi rimborsa prima non riceve interessi. Esente da imposta di successione; bollo esente fino a 5.000 € di valore complessivo."
+    },
+    {
+      "id": "bfp-tf412a260922",
+      "name": "Buono Rinnova Prima 3x4 Premio serie TF412A260922",
+      "family": "Buono Rinnova Prima 3x4 Premio",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2026-09-22",
+      "subscribableTo": "2026-11-16",
+      "method": "COMPOUND",
+      "taxRate": "0.125",
+      "dayCount": "ACT_ACT",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "months": 144
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.01"
+          },
+          {
+            "months": 36,
+            "rate": "0.02"
+          },
+          {
+            "months": 72,
+            "rate": "0.0301"
+          },
+          {
+            "months": 108,
+            "rate": "0.0893"
+          }
+        ]
+      },
+      "maturityFactor": "1.54488882",
+      "sources": [
+        {
+          "publisher": "Poste Italiane - Cassa Depositi e Prestiti",
+          "title": "Foglio informativo Buono Rinnova Prima 3x4 Premio serie TF412A260922",
+          "url": "https://www.media.poste.it/01e60160-1b68-42b5-a9b8-b74183cefec8/file/fi-TF412A260922",
+          "checked": "2026-11-29"
+        },
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico Buono Rinnova Prima 3x4 Premio",
+          "url": "https://buonielibretti.poste.it/buoni-fruttiferi-postali/storico-buono-rinnova-prima-3x4-premio",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Prenotabile solo in ufficio postale con buoni in scadenza entro 30 giorni. Al 12° anno include un premio del 20% del valore nominale (già compreso nel tasso dell'ultimo triennio). Il tasso cresce a ogni triennio: chi rimborsa prima perde gli interessi del triennio in corso. Il calcolo vale tenendo il buono fino alla scadenza. Esente da imposta di successione; bollo esente fino a 5.000 € di valore complessivo."
+    },
+    {
+      "id": "supersmart-offerta-180-2022-12-21",
+      "name": "Offerta Supersmart 180 giorni (dal 21/12/2022 al 12/06/2023)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2022-12-21",
+      "subscribableTo": "2023-06-12",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 180
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.015"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Foglio informativo Libretto Smart 19 gennaio 2023",
+          "url": "https://www.media.poste.it/acb06338-a1bd-4847-a959-8448a38e95d0/web/fi-libretto-smart-19gennaio2023",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Per tutti i titolari del Libretto Smart. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-premium-270-2023-01-19",
+      "name": "Offerta Supersmart Premium 270 giorni (dal 19/01/2023 al 06/03/2023)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2023-01-19",
+      "subscribableTo": "2023-03-06",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 270
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.03"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Foglio informativo Libretto Smart 19 gennaio 2023",
+          "url": "https://www.media.poste.it/acb06338-a1bd-4847-a959-8448a38e95d0/web/fi-libretto-smart-19gennaio2023",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo per Nuova Liquidità (bonifici, assegni, accredito di stipendio o pensione dopo la data di riferimento). Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-premium-300-2023-03-21",
+      "name": "Offerta Supersmart Premium 300 giorni (dal 21/03/2023 al 08/05/2023)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2023-03-21",
+      "subscribableTo": "2023-05-08",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 300
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.03"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Foglio informativo Libretto Smart 21 marzo 2023",
+          "url": "https://www.media.poste.it/48e1857c-a6af-45e1-9d1e-b616a903fa73/web/fi-libretto-smart-21marzo2023",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo per Nuova Liquidità (bonifici, assegni, accredito di stipendio o pensione dopo la data di riferimento). Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-premium-300-2023-05-23",
+      "name": "Offerta Supersmart Premium 300 giorni (dal 23/05/2023 al 05/07/2023)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2023-05-23",
+      "subscribableTo": "2023-07-05",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 300
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.03"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Foglio informativo Libretto Smart 23 maggio 2023",
+          "url": "https://www.media.poste.it/8d2f5292-bca4-45e3-914c-9eebb9faaaff/web/fi-libretto-smart-23maggio2023",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo per Nuova Liquidità (bonifici, assegni, accredito di stipendio o pensione dopo la data di riferimento). Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-offerta-360-2023-06-13",
+      "name": "Offerta Supersmart 360 giorni (dal 13/06/2023 al 06/09/2023)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2023-06-13",
+      "subscribableTo": "2023-09-06",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 360
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.015"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Foglio informativo Libretto Smart 12 luglio 2023",
+          "url": "https://www.media.poste.it/7058014f-5279-42cf-b667-363c1a414a4b/web/fi-libretto-smart-12luglio2023",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Per tutti i titolari del Libretto Smart. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-offerta-540-2023-07-06",
+      "name": "Offerta Supersmart 540 giorni (dal 06/07/2023 al 11/07/2023)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2023-07-06",
+      "subscribableTo": "2023-07-11",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 540
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.03"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Foglio informativo Libretto Smart 6 luglio 2023",
+          "url": "https://www.media.poste.it/69ddbc55-4aa4-4c78-b282-685f391adc7c/web/fi-libretto-smart-6luglio2023",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Per tutti i titolari del Libretto Smart. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-rinnova-365-2023-07-06",
+      "name": "Offerta Supersmart Rinnova 365 giorni (dal 06/07/2023 al 06/09/2023)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2023-07-06",
+      "subscribableTo": "2023-09-06",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 365
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.03"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Foglio informativo Libretto Smart 6 luglio 2023",
+          "url": "https://www.media.poste.it/69ddbc55-4aa4-4c78-b282-685f391adc7c/web/fi-libretto-smart-6luglio2023",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Per reinvestire somme di accantonamenti Premium 270/300 giorni scaduti dal 15 giugno 2023. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-premium-270-2023-07-18",
+      "name": "Offerta Supersmart Premium 270 giorni (dal 18/07/2023 al 06/09/2023)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2023-07-18",
+      "subscribableTo": "2023-09-06",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 270
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.035"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Foglio informativo Libretto Smart 18 luglio 2023",
+          "url": "https://www.media.poste.it/5eceff3d-acba-4a1b-8ba1-622ce9618c36/web/fi-libretto-smart-18luglio2023",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo per Nuova Liquidità (bonifici, assegni, accredito di stipendio o pensione dopo la data di riferimento). Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-offerta-360-2023-09-07",
+      "name": "Offerta Supersmart 360 giorni (dal 07/09/2023 al 20/07/2024)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2023-09-07",
+      "subscribableTo": "2024-07-20",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 360
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.025"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Foglio informativo Libretto Smart 7 settembre 2023",
+          "url": "https://www.media.poste.it/eedf8cf0-a40d-4441-ab02-8e38611ad732/web/fi-libretto-smart-7-settembre-2023",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Per tutti i titolari del Libretto Smart. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-premium-366-2023-09-19",
+      "name": "Offerta Supersmart Premium 366 giorni (dal 19/09/2023 al 06/11/2023)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2023-09-19",
+      "subscribableTo": "2023-11-06",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 366
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.035"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Foglio informativo Libretto Smart 19 settembre 2023",
+          "url": "https://www.media.poste.it/5f615e64-23c5-4d78-bd78-912277c98879/web/fi-libretto-smart-19-settembre-2023",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo per Nuova Liquidità (bonifici, assegni, accredito di stipendio o pensione dopo la data di riferimento). Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-premium-540-2023-11-15",
+      "name": "Offerta Supersmart Premium 540 giorni (dal 15/11/2023 al 10/01/2024)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2023-11-15",
+      "subscribableTo": "2024-01-10",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 540
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.04"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Foglio informativo Libretto Smart 15 novembre 2023",
+          "url": "https://www.media.poste.it/024633ec-b61c-40f9-b6ab-b3e45f5b8b90/file/fi-libretto-smart-15-novembre-2023",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo per Nuova Liquidità (bonifici, assegni, accredito di stipendio o pensione dopo la data di riferimento). Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-pensione-364-2023-11-15",
+      "name": "Offerta Supersmart Pensione 364 giorni (dal 15/11/2023 al 20/07/2024)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2023-11-15",
+      "subscribableTo": "2024-07-20",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 364
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.035"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Foglio informativo Libretto Smart 15 novembre 2023",
+          "url": "https://www.media.poste.it/024633ec-b61c-40f9-b6ab-b3e45f5b8b90/file/fi-libretto-smart-15-novembre-2023",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo con la pensione INPS accreditata sul Libretto Smart. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-premium-366-2024-01-23",
+      "name": "Offerta Supersmart Premium 366 giorni (dal 23/01/2024 al 07/03/2024)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2024-01-23",
+      "subscribableTo": "2024-03-07",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 366
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.03"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Foglio informativo Libretto Smart 23 gennaio 2024",
+          "url": "https://www.media.poste.it/7a13a4d4-2ce8-44c8-b306-3aa73e955507/file/fi-libretto-smart-23-gennaio-2024",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo per Nuova Liquidità (bonifici, assegni, accredito di stipendio o pensione dopo la data di riferimento). Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-premium-366-2024-03-19",
+      "name": "Offerta Supersmart Premium 366 giorni (dal 19/03/2024 al 09/05/2024)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2024-03-19",
+      "subscribableTo": "2024-05-09",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 366
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.035"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Foglio informativo Libretto Smart 19 marzo 2024",
+          "url": "https://www.media.poste.it/b25d5d95-1eba-4419-9ffe-137fabb80520/file/fi-libretto-smart-19-marzo-2024",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo per Nuova Liquidità (bonifici, assegni, accredito di stipendio o pensione dopo la data di riferimento). Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-premium-366-2024-07-22",
+      "name": "Deposito Supersmart Premium 366 giorni (dal 22/07/2024 al 12/09/2024)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2024-07-22",
+      "subscribableTo": "2024-09-12",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 366
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.03"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Premium",
+          "url": "https://www.media.poste.it/a42d1e4f-a87f-4264-b340-6c06cf78380c/file/tassi-deposito-supersmart-premium-2024",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo per Nuova Liquidità (bonifici, assegni, accredito di stipendio o pensione dopo la data di riferimento). Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-premium-366-2025-01-14",
+      "name": "Deposito Supersmart Premium 366 giorni (dal 14/01/2025 al 10/02/2025)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2025-01-14",
+      "subscribableTo": "2025-02-10",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 366
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.025"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Premium",
+          "url": "https://www.media.poste.it/a42d1e4f-a87f-4264-b340-6c06cf78380c/file/tassi-deposito-supersmart-premium-2024",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo per Nuova Liquidità (bonifici, assegni, accredito di stipendio o pensione dopo la data di riferimento). Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-premium-366-2025-02-11",
+      "name": "Deposito Supersmart Premium 366 giorni (dal 11/02/2025 al 20/02/2025)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2025-02-11",
+      "subscribableTo": "2025-02-20",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 366
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.0275"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Premium",
+          "url": "https://www.media.poste.it/a42d1e4f-a87f-4264-b340-6c06cf78380c/file/tassi-deposito-supersmart-premium-2024",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo per Nuova Liquidità (bonifici, assegni, accredito di stipendio o pensione dopo la data di riferimento). Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-premium-366-2025-03-11",
+      "name": "Deposito Supersmart Premium 366 giorni (dal 11/03/2025 al 04/04/2025)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2025-03-11",
+      "subscribableTo": "2025-04-04",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 366
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.0225"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Premium",
+          "url": "https://www.media.poste.it/a42d1e4f-a87f-4264-b340-6c06cf78380c/file/tassi-deposito-supersmart-premium-2024",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo per Nuova Liquidità (bonifici, assegni, accredito di stipendio o pensione dopo la data di riferimento). Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-premium-366-2025-04-14",
+      "name": "Deposito Supersmart Premium 366 giorni (dal 14/04/2025 al 12/06/2025)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2025-04-14",
+      "subscribableTo": "2025-06-12",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 366
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.02"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Premium",
+          "url": "https://www.media.poste.it/a42d1e4f-a87f-4264-b340-6c06cf78380c/file/tassi-deposito-supersmart-premium-2024",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo per Nuova Liquidità (bonifici, assegni, accredito di stipendio o pensione dopo la data di riferimento). Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-premium-366-2025-09-09",
+      "name": "Deposito Supersmart Premium 366 giorni (dal 09/09/2025 al 23/10/2025)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2025-09-09",
+      "subscribableTo": "2025-10-23",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 366
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.02"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Premium",
+          "url": "https://www.media.poste.it/a42d1e4f-a87f-4264-b340-6c06cf78380c/file/tassi-deposito-supersmart-premium-2024",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo per Nuova Liquidità (bonifici, assegni, accredito di stipendio o pensione dopo la data di riferimento). Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-premium-366-2026-01-16",
+      "name": "Deposito Supersmart Premium 366 giorni (dal 16/01/2026 al 05/03/2026)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2026-01-16",
+      "subscribableTo": "2026-03-05",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 366
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.0225"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Premium",
+          "url": "https://www.media.poste.it/a42d1e4f-a87f-4264-b340-6c06cf78380c/file/tassi-deposito-supersmart-premium-2024",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo per Nuova Liquidità (bonifici, assegni, accredito di stipendio o pensione dopo la data di riferimento). Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-premium-366-2026-05-19",
+      "name": "Deposito Supersmart Premium 366 giorni (dal 19/05/2026 al 09/07/2026)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2026-05-19",
+      "subscribableTo": "2026-07-09",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 366
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.0325"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Premium",
+          "url": "https://www.media.poste.it/a42d1e4f-a87f-4264-b340-6c06cf78380c/file/tassi-deposito-supersmart-premium-2024",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo per Nuova Liquidità (bonifici, assegni, accredito di stipendio o pensione dopo la data di riferimento). Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-premium-366-2026-07-24",
+      "name": "Deposito Supersmart Premium 366 giorni (dal 24/07/2026 al 10/09/2026)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2026-07-24",
+      "subscribableTo": "2026-09-10",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 366
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.0325"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Premium",
+          "url": "https://www.media.poste.it/a42d1e4f-a87f-4264-b340-6c06cf78380c/file/tassi-deposito-supersmart-premium-2024",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo per Nuova Liquidità (bonifici, assegni, accredito di stipendio o pensione dopo la data di riferimento). Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-young-180-2024-07-21",
+      "name": "Deposito Supersmart Young 180 giorni (dal 21/07/2024 al 23/09/2024)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2024-07-21",
+      "subscribableTo": "2024-09-23",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 180
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.03"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Young",
+          "url": "https://www.media.poste.it/b4ea8a7a-a3ea-44a9-9363-6eb8a208c476/file/tassi-deposito-supersmart-young-2024",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Dai 18 ai 35 anni. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-young-180-2024-09-24",
+      "name": "Deposito Supersmart Young 180 giorni (dal 24/09/2024 al 25/11/2024)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2024-09-24",
+      "subscribableTo": "2024-11-25",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 180
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.025"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Young",
+          "url": "https://www.media.poste.it/b4ea8a7a-a3ea-44a9-9363-6eb8a208c476/file/tassi-deposito-supersmart-young-2024",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Dai 18 ai 35 anni. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-young-180-2024-11-26",
+      "name": "Deposito Supersmart Young 180 giorni (dal 26/11/2024 al 30/12/2024)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2024-11-26",
+      "subscribableTo": "2024-12-30",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 180
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.03"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Young",
+          "url": "https://www.media.poste.it/b4ea8a7a-a3ea-44a9-9363-6eb8a208c476/file/tassi-deposito-supersmart-young-2024",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Dai 18 ai 35 anni. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-young-180-2024-12-31",
+      "name": "Deposito Supersmart Young 180 giorni (dal 31/12/2024 al 15/01/2025)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2024-12-31",
+      "subscribableTo": "2025-01-15",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 180
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.025"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Young",
+          "url": "https://www.media.poste.it/b4ea8a7a-a3ea-44a9-9363-6eb8a208c476/file/tassi-deposito-supersmart-young-2024",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Dai 18 ai 35 anni. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-young-180-2025-01-16",
+      "name": "Deposito Supersmart Young 180 giorni (dal 16/01/2025 al 10/03/2025)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2025-01-16",
+      "subscribableTo": "2025-03-10",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 180
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.0225"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Young",
+          "url": "https://www.media.poste.it/b4ea8a7a-a3ea-44a9-9363-6eb8a208c476/file/tassi-deposito-supersmart-young-2024",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Dai 18 ai 35 anni. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-young-180-2025-03-11",
+      "name": "Deposito Supersmart Young 180 giorni (dal 11/03/2025 al 18/05/2026)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2025-03-11",
+      "subscribableTo": "2026-05-18",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 180
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.02"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Young",
+          "url": "https://www.media.poste.it/b4ea8a7a-a3ea-44a9-9363-6eb8a208c476/file/tassi-deposito-supersmart-young-2024",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Dai 18 ai 35 anni. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-young-180-2026-05-19",
+      "name": "Deposito Supersmart Young 180 giorni (dal 19/05/2026 al 23/07/2026)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2026-05-19",
+      "subscribableTo": "2026-07-23",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 180
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.0225"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Young",
+          "url": "https://www.media.poste.it/b4ea8a7a-a3ea-44a9-9363-6eb8a208c476/file/tassi-deposito-supersmart-young-2024",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Dai 18 ai 35 anni. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-young-180-2026-07-24",
+      "name": "Deposito Supersmart Young 180 giorni (dal 24/07/2026 al 21/09/2026)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2026-07-24",
+      "subscribableTo": "2026-09-21",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 180
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.025"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Young",
+          "url": "https://www.media.poste.it/b4ea8a7a-a3ea-44a9-9363-6eb8a208c476/file/tassi-deposito-supersmart-young-2024",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Dai 18 ai 35 anni. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-young-180-2026-09-22",
+      "name": "Deposito Supersmart Young 180 giorni (dal 22/09/2026)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2026-09-22",
+      "subscribableTo": null,
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 180
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.0325"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Young",
+          "url": "https://www.media.poste.it/b4ea8a7a-a3ea-44a9-9363-6eb8a208c476/file/tassi-deposito-supersmart-young-2024",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Dai 18 ai 35 anni. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-pensione-364-2024-07-21",
+      "name": "Deposito Supersmart Pensione 364 giorni (dal 21/07/2024 al 23/09/2024)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2024-07-21",
+      "subscribableTo": "2024-09-23",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 364
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.03"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Pensione",
+          "url": "https://www.media.poste.it/5f5f7244-89fe-4ed2-8dec-7fd163246eb3/file/tassi-deposito-supersmart-pensione-2024",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo con la pensione INPS accreditata sul Libretto Smart. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-pensione-364-2024-09-24",
+      "name": "Deposito Supersmart Pensione 364 giorni (dal 24/09/2024 al 15/01/2025)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2024-09-24",
+      "subscribableTo": "2025-01-15",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 364
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.025"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Pensione",
+          "url": "https://www.media.poste.it/5f5f7244-89fe-4ed2-8dec-7fd163246eb3/file/tassi-deposito-supersmart-pensione-2024",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo con la pensione INPS accreditata sul Libretto Smart. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-pensione-364-2025-01-16",
+      "name": "Deposito Supersmart Pensione 364 giorni (dal 16/01/2025 al 10/03/2025)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2025-01-16",
+      "subscribableTo": "2025-03-10",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 364
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.0225"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Pensione",
+          "url": "https://www.media.poste.it/5f5f7244-89fe-4ed2-8dec-7fd163246eb3/file/tassi-deposito-supersmart-pensione-2024",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo con la pensione INPS accreditata sul Libretto Smart. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-pensione-364-2025-03-11",
+      "name": "Deposito Supersmart Pensione 364 giorni (dal 11/03/2025 al 18/05/2026)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2025-03-11",
+      "subscribableTo": "2026-05-18",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 364
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.02"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Pensione",
+          "url": "https://www.media.poste.it/5f5f7244-89fe-4ed2-8dec-7fd163246eb3/file/tassi-deposito-supersmart-pensione-2024",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo con la pensione INPS accreditata sul Libretto Smart. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-pensione-364-2026-05-19",
+      "name": "Deposito Supersmart Pensione 364 giorni (dal 19/05/2026 al 23/07/2026)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2026-05-19",
+      "subscribableTo": "2026-07-23",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 364
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.0225"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Pensione",
+          "url": "https://www.media.poste.it/5f5f7244-89fe-4ed2-8dec-7fd163246eb3/file/tassi-deposito-supersmart-pensione-2024",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo con la pensione INPS accreditata sul Libretto Smart. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-pensione-364-2026-07-24",
+      "name": "Deposito Supersmart Pensione 364 giorni (dal 24/07/2026 al 21/09/2026)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2026-07-24",
+      "subscribableTo": "2026-09-21",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 364
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.025"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Pensione",
+          "url": "https://www.media.poste.it/5f5f7244-89fe-4ed2-8dec-7fd163246eb3/file/tassi-deposito-supersmart-pensione-2024",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo con la pensione INPS accreditata sul Libretto Smart. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-pensione-364-2026-09-22",
+      "name": "Deposito Supersmart Pensione 364 giorni (dal 22/09/2026)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2026-09-22",
+      "subscribableTo": null,
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 364
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.0325"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Pensione",
+          "url": "https://www.media.poste.it/5f5f7244-89fe-4ed2-8dec-7fd163246eb3/file/tassi-deposito-supersmart-pensione-2024",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo con la pensione INPS accreditata sul Libretto Smart. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-open-360-2024-07-21",
+      "name": "Deposito Supersmart Open 360 giorni (dal 21/07/2024 al 23/09/2024)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2024-07-21",
+      "subscribableTo": "2024-09-23",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 360
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.025"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Open",
+          "url": "https://www.media.poste.it/2fbbe120-a84c-4aef-b82d-e86a8ffbb2bd/file/tassi-deposito-supersmart-open-2024",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Per i maggiorenni. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-open-360-2024-09-24",
+      "name": "Deposito Supersmart Open 360 giorni (dal 24/09/2024 al 15/01/2025)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2024-09-24",
+      "subscribableTo": "2025-01-15",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 360
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.02"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Open",
+          "url": "https://www.media.poste.it/2fbbe120-a84c-4aef-b82d-e86a8ffbb2bd/file/tassi-deposito-supersmart-open-2024",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Per i maggiorenni. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-open-360-2025-01-16",
+      "name": "Deposito Supersmart Open 360 giorni (dal 16/01/2025 al 18/05/2026)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2025-01-16",
+      "subscribableTo": "2026-05-18",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 360
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.015"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Open",
+          "url": "https://www.media.poste.it/2fbbe120-a84c-4aef-b82d-e86a8ffbb2bd/file/tassi-deposito-supersmart-open-2024",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Per i maggiorenni. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-open-360-2026-05-19",
+      "name": "Deposito Supersmart Open 360 giorni (dal 19/05/2026 al 21/09/2026)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2026-05-19",
+      "subscribableTo": "2026-09-21",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 360
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.0175"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Open",
+          "url": "https://www.media.poste.it/2fbbe120-a84c-4aef-b82d-e86a8ffbb2bd/file/tassi-deposito-supersmart-open-2024",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Per i maggiorenni. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-open-360-2026-09-22",
+      "name": "Deposito Supersmart Open 360 giorni (dal 22/09/2026)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2026-09-22",
+      "subscribableTo": null,
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 360
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.0225"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Open",
+          "url": "https://www.media.poste.it/2fbbe120-a84c-4aef-b82d-e86a8ffbb2bd/file/tassi-deposito-supersmart-open-2024",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Per i maggiorenni. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-rinnova-540-2025-05-06",
+      "name": "Deposito Supersmart Rinnova 540 giorni (dal 06/05/2025 al 18/05/2026)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2025-05-06",
+      "subscribableTo": "2026-05-18",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 540
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.0175"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Rinnova",
+          "url": "https://www.media.poste.it/d4dca824-a9a5-42a1-9802-5890b379c49c/file/tassi-deposito-supersmart-rinnova-2025",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Per reinvestire somme di accantonamenti Premium scaduti. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-rinnova-540-2026-05-19",
+      "name": "Deposito Supersmart Rinnova 540 giorni (dal 19/05/2026 al 21/09/2026)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2026-05-19",
+      "subscribableTo": "2026-09-21",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 540
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.02"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Rinnova",
+          "url": "https://www.media.poste.it/d4dca824-a9a5-42a1-9802-5890b379c49c/file/tassi-deposito-supersmart-rinnova-2025",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Per reinvestire somme di accantonamenti Premium scaduti. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-rinnova-540-2026-09-22",
+      "name": "Deposito Supersmart Rinnova 540 giorni (dal 22/09/2026)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2026-09-22",
+      "subscribableTo": null,
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 540
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.025"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Rinnova",
+          "url": "https://www.media.poste.it/d4dca824-a9a5-42a1-9802-5890b379c49c/file/tassi-deposito-supersmart-rinnova-2025",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Per reinvestire somme di accantonamenti Premium scaduti. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-plus-363-2025-11-10",
+      "name": "Deposito Supersmart Plus 363 giorni (dal 10/11/2025 al 15/01/2026)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2025-11-10",
+      "subscribableTo": "2026-01-15",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 363
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.03"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Plus",
+          "url": "https://www.media.poste.it/43103295-66e9-4302-a2fb-12412c51750a/file/tassi-deposito-supersmart-plus-2025",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo con l'Opzione Risparmio Smart attiva; dal 29/09/2026 al massimo 10.000 € per libretto. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-plus-181-2026-01-16",
+      "name": "Deposito Supersmart Plus 181 giorni (dal 16/01/2026 al 18/03/2026)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2026-01-16",
+      "subscribableTo": "2026-03-18",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 181
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.025"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Plus",
+          "url": "https://www.media.poste.it/43103295-66e9-4302-a2fb-12412c51750a/file/tassi-deposito-supersmart-plus-2025",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo con l'Opzione Risparmio Smart attiva; dal 29/09/2026 al massimo 10.000 € per libretto. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-plus-181-2026-03-19",
+      "name": "Deposito Supersmart Plus 181 giorni (dal 19/03/2026 al 14/09/2026)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2026-03-19",
+      "subscribableTo": "2026-09-14",
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 181
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.0325"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Plus",
+          "url": "https://www.media.poste.it/43103295-66e9-4302-a2fb-12412c51750a/file/tassi-deposito-supersmart-plus-2025",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo con l'Opzione Risparmio Smart attiva; dal 29/09/2026 al massimo 10.000 € per libretto. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    },
+    {
+      "id": "supersmart-plus-181-2026-09-29",
+      "name": "Deposito Supersmart Plus 181 giorni (dal 29/09/2026)",
+      "family": "Supersmart",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2026-09-29",
+      "subscribableTo": null,
+      "method": "SIMPLE",
+      "taxRate": "0.26",
+      "dayCount": "CIVIL_YEAR",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "days": 181
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.035"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico tassi Deposito Supersmart Plus",
+          "url": "https://www.media.poste.it/43103295-66e9-4302-a2fb-12412c51750a/file/tassi-deposito-supersmart-plus-2025",
+          "checked": "2026-11-29"
+        }
+      ],
+      "notes": "Solo con l'Opzione Risparmio Smart attiva; dal 29/09/2026 al massimo 10.000 € per libretto. Interessi accreditati alla scadenza; chi svincola prima perde il tasso dell'offerta. Imposta di bollo 0,20% annuo a parte."
+    }
+  ]
+}

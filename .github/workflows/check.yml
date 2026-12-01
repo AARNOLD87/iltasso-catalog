@@ -1,0 +1,46 @@
+name: Check catalog
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Valid JSON, known version, unique ids, every product with a source
+        run: |
+          python3 - <<'PY'
+          import json, sys
+          catalog = json.load(open("catalogo.json", encoding="utf-8"))
+          errors = []
+          if catalog.get("version") != 1:
+              errors.append(f"unknown version {catalog.get('version')}")
+          ids = [p.get("id") for p in catalog.get("products", [])]
+          dupes = {i for i in ids if ids.count(i) > 1}
+          if dupes:
+              errors.append(f"duplicate ids: {sorted(dupes)}")
+          for p in catalog.get("products", []):
+              if not p.get("sources"):
+                  errors.append(f"{p.get('id')}: no sources")
+          if errors:
+              print("\n".join(errors))
+              sys.exit(1)
+          print(f"{len(ids)} products, all fine")
+          PY
+      - name: No product removed
+        if: github.event_name == 'pull_request'
+        run: |
+          git fetch --depth=1 origin "${{ github.base_ref }}"
+          git show "origin/${{ github.base_ref }}:catalogo.json" > base.json
+          python3 - <<'PY'
+          import json, sys
+          ids = lambda f: {p["id"] for p in json.load(open(f, encoding="utf-8"))["products"]}
+          gone = ids("base.json") - ids("catalogo.json")
+          if gone:
+              print(f"products removed: {sorted(gone)}")
+              sys.exit(1)
+          print("no product removed")
+          PY

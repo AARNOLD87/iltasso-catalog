@@ -1046,6 +1046,46 @@
       "notes": "Solo da Libretto, per la Nuova Liquidità arrivata dopo il 2 aprile 2026. Fine collocamento 7 maggio 2026 secondo il foglio informativo; lo storico Poste indica anche il 16 novembre 2026. Interessi solo alla scadenza: chi rimborsa prima non riceve interessi. Esente da imposta di successione; bollo esente fino a 5.000 € di valore complessivo."
     },
     {
+      "id": "bfp-tf004a261117",
+      "name": "Buono Premium 4 anni serie TF004A261117",
+      "family": "Buono Premium 4 anni",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2026-11-17",
+      "subscribableTo": null,
+      "method": "COMPOUND",
+      "taxRate": "0.125",
+      "dayCount": "ACT_ACT",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "months": 48
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.04"
+          }
+        ]
+      },
+      "maturityFactor": "1.16985856",
+      "sources": [
+        {
+          "publisher": "Poste Italiane - Cassa Depositi e Prestiti",
+          "title": "Foglio informativo Buono Premium 4 anni serie TF004A261117",
+          "url": "https://www.media.poste.it/063fb346-ebb7-4bea-8d11-eff5764af050/file/fi-TF004A261117",
+          "checked": "2026-12-01"
+        },
+        {
+          "publisher": "Poste Italiane",
+          "title": "Buono Premium 4 anni",
+          "url": "https://buonielibretti.poste.it/buoni-fruttiferi-postali/buono-premium-4-anni",
+          "checked": "2026-12-01"
+        }
+      ],
+      "notes": "La sottoscrizione e' consentita alle sole persone fisiche titolari di Libretto di Risparmio Postale e per un importo non superiore alla Nuova Liquidita'."
+    },
+    {
       "id": "bfp-tf412a260922",
       "name": "Buono Rinnova Prima 3x4 Premio serie TF412A260922",
       "family": "Buono Rinnova Prima 3x4 Premio",

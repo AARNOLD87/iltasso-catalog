@@ -1138,6 +1138,46 @@
       "notes": "Prenotabile solo in ufficio postale con buoni in scadenza entro 30 giorni. Al 12° anno include un premio del 20% del valore nominale (già compreso nel tasso dell'ultimo triennio). Il tasso cresce a ogni triennio: chi rimborsa prima perde gli interessi del triennio in corso. Il calcolo vale tenendo il buono fino alla scadenza. Esente da imposta di successione; bollo esente fino a 5.000 € di valore complessivo."
     },
     {
+      "id": "bfp-tf106m260724",
+      "name": "Buono per un Buono 6 mesi serie TF106M260724",
+      "family": "Buono per un Buono 6 mesi",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2026-07-24",
+      "subscribableTo": "2026-11-16",
+      "method": "COMPOUND",
+      "taxRate": "0.125",
+      "dayCount": "ACT_ACT",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "months": 6
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.0175"
+          }
+        ]
+      },
+      "maturityFactor": "1.00871205",
+      "sources": [
+        {
+          "publisher": "Poste Italiane - Cassa Depositi e Prestiti",
+          "title": "Foglio informativo Buono per un Buono 6 mesi serie TF106M260724",
+          "url": "https://www.media.poste.it/1bc3aca6-cbb6-4e35-982c-82e43401dc86/file/fi-TF106M260724",
+          "checked": "2026-12-15"
+        },
+        {
+          "publisher": "Poste Italiane",
+          "title": "Storico Buono per un Buono 6 mesi",
+          "url": "https://buonielibretti.poste.it/buoni-fruttiferi-postali/storico-buono-per-un-buono-6-mesi",
+          "checked": "2026-12-15"
+        }
+      ],
+      "notes": "I Buono per un Buono 6 mesi possono essere intestati esclusivamente a persone fisiche maggiori di età. È ammessa la cointestazione dei buoni a più soggetti, in numero non superiore a quattro."
+    },
+    {
       "id": "supersmart-offerta-180-2022-12-21",
       "name": "Offerta Supersmart 180 giorni (dal 21/12/2022 al 12/06/2023)",
       "family": "Supersmart",

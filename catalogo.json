@@ -1178,6 +1178,46 @@
       "notes": "I Buono per un Buono 6 mesi possono essere intestati esclusivamente a persone fisiche maggiori di età. È ammessa la cointestazione dei buoni a più soggetti, in numero non superiore a quattro."
     },
     {
+      "id": "bfp-tf106m261117",
+      "name": "Buono per un Buono 6 mesi serie TF106M261117",
+      "family": "Buono per un Buono 6 mesi",
+      "issuer": "Cassa Depositi e Prestiti",
+      "subscribableFrom": "2026-11-17",
+      "subscribableTo": null,
+      "method": "COMPOUND",
+      "taxRate": "0.125",
+      "dayCount": "ACT_ACT",
+      "dates": {
+        "type": "FROM_SUBSCRIPTION",
+        "months": 6
+      },
+      "rates": {
+        "type": "FROM_START",
+        "steps": [
+          {
+            "months": 0,
+            "rate": "0.0175"
+          }
+        ]
+      },
+      "maturityFactor": "1.00871205",
+      "sources": [
+        {
+          "publisher": "Poste Italiane - Cassa Depositi e Prestiti",
+          "title": "Foglio informativo Buono per un Buono 6 mesi serie TF106M261117",
+          "url": "https://www.media.poste.it/53cc80dc-0464-47f1-ab02-ffe4c2eac8f1/file/fi-TF106M261117",
+          "checked": "2026-12-15"
+        },
+        {
+          "publisher": "Poste Italiane",
+          "title": "Buono per un Buono 6 mesi",
+          "url": "https://buonielibretti.poste.it/buoni-fruttiferi-postali/buono-per-un-buono-6-mesi",
+          "checked": "2026-12-15"
+        }
+      ],
+      "notes": "Riservato a persone fisiche maggiori di età"
+    },
+    {
       "id": "supersmart-offerta-180-2022-12-21",
       "name": "Offerta Supersmart 180 giorni (dal 21/12/2022 al 12/06/2023)",
       "family": "Supersmart",
